@@ -2,9 +2,9 @@
 class Vamplifier < Formula
   desc "Hi-fi internet radio player for the terminal"
   homepage "https://github.com/jackspiering/vamplifier"
-  url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.1/vamplifier-macos-arm64.tar.gz"
-  version "0.17.1"
-  sha256 "522638cded6311b6ee66d79adb2f8a352d7ce72b4e22df5db7347322cc90c46f"
+  url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.2/vamplifier-macos-arm64.tar.gz"
+  version "0.17.2"
+  sha256 "c8a29e546120f65a5a19da1aaabba62f33eada61806d14f7fb68b70d5d19a86b"
   license "MIT"
 
   on_macos do
@@ -14,12 +14,12 @@ class Vamplifier < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.1/vamplifier-linux-aarch64.tar.gz"
-      sha256 "f20b5100765a13f3767b20d5d903c527e3bbd312a908d3dd16646ced3330daf9"
+      url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.2/vamplifier-linux-aarch64.tar.gz"
+      sha256 "9c386c52576825d8e286774caaa4a4488e20b31fb896690cbb0add830675e619"
     end
     on_intel do
-      url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.1/vamplifier-linux-x86_64.tar.gz"
-      sha256 "a83b2593f23e9e9d708557067b7f345d8f863d0821bcc00727247866e34abe83"
+      url "https://github.com/jackspiering/vamplifier/releases/download/v0.17.2/vamplifier-linux-x86_64.tar.gz"
+      sha256 "4766d8d0d899e23e8149f94798276ab6ae34d04a2d0d44c8fd5f9cfec39e57d2"
     end
   end
 
